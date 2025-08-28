@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weatherings</title>
+    <link rel="icon" type="image/x-icon" href="images/cloud.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="resultsPage">
+    <!-- Loading overlay -->
+    <div id="loading-screen">
+        <div class="dots">
+        <span>.</span><span>.</span><span>.</span>
+        </div>
+    </div>
+
+    <div id="weather-card" class="weather-card" style="display:none;">
+        <div class="weather-icon" id="weather-icon"></div>
+        <div class="temperature" id="temperature"></div>
+        <div class="location" id="location"></div>
+        <div class="current-time" id="current-time"></div>
+        <div class="details" id="details"></div>
+      </div>
+    <script src="results.js"></script>
+</body>
+</html>
