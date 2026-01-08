@@ -1,6 +1,6 @@
 ## weatherings -- your weather dashboard
 
-a sleek, minimal weather dashboard built with vanilla js, html & css. search for any city and get current weather conditions, a 3-hour forecast, and smooth animated gradients that match the weather! ☁️ ☀️ 🌙
+a sleek, minimal weather dashboard built with vanilla js, html & css. search for any city and get current weather conditions, a 3-hour forecast, and smooth animated gradients that match the weather!  ☁️ ☀️ 🌙
 
 ### project overview .ᐟ
 - search any city and get real-time weather data from openweathermap's free tier api. <br>
@@ -9,7 +9,7 @@ a sleek, minimal weather dashboard built with vanilla js, html & css. search for
 - smooth animated gradient backgrounds that shift based on weather type (sunny, cloudy, rainy, night). <br>
 - toggle between metric (°C) and imperial (°F) units. <br>
 - responsive design optimized for both desktop and mobile. <br>
-- api key is **never exposed**  ദ്ദി(˵ •̀ ᴗ - ˵ ) ✧
+- api key is **never exposed**   ദ്ദി(˵ •̀ ᴗ - ˵ ) ✧
 
 ### usage .ᐟ
 
@@ -30,4 +30,4 @@ fully functional and ready to use! potential future improvements: hourly charts,
 
 <div align="center">═══════</div> <br>
 
-*built with love and a lot of css gradients* ✧
+*built with love and a lot of css gradients* ᡣ𐭩
