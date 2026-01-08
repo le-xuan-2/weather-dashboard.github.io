@@ -1,75 +1,33 @@
-# Weather Dashboard — Vercel Deployment
+## weatherings -- your weather dashboard
 
-This project is a static front-end plus a small serverless proxy used to keep your OpenWeather API key secret. The proxy is implemented as a Vercel serverless function at `api/weather.js` and expects an environment variable named `OPENWEATHER_KEY`.
+a sleek, minimal weather dashboard built with vanilla js, html & css. search for any city and get current weather conditions, a 3-hour forecast, and smooth animated gradients that match the weather! ☁️ ☀️ 🌙
 
-Quick steps to deploy to Vercel
+### project overview .ᐟ
+- search any city and get real-time weather data from openweathermap's free tier api. <br>
+- displays current conditions: temperature, feels-like, humidity, wind, pressure, sunrise/sunset. <br>
+- shows a 3-hour forecast for the next 24 hours. <br>
+- smooth animated gradient backgrounds that shift based on weather type (sunny, cloudy, rainy, night). <br>
+- toggle between metric (°C) and imperial (°F) units. <br>
+- responsive design optimized for both desktop and mobile. <br>
+- api key is **never exposed**  ദ്ദി(˵ •̀ ᴗ - ˵ ) ✧
 
-1. Install Vercel CLI (optional) and log in:
+### usage .ᐟ
 
-```bash
-npm i -g vercel
-vercel login
-```
+**local development (with free openweathermap key):**
+1. clone or download the repository. <br>
+2. go to [openweathermap.org](https://openweathermap.org/api), sign up, and grab your free api key. <br>
+3. create a file named `dev-config.js` in the project root:
+   ```javascript
+   window.__DEV_OPENWEATHER_KEY__ = "your_api_key_here";
+   ```
+4. start a local server (e.g., `python3 -m http.server 3000`). <br>
+5. open `http://localhost:3000/index.html` and search for a city! <br>
 
-2. Add your OpenWeather API key to Vercel project environment variables (via web dashboard or CLI):
+**important:** never commit your api key or `dev-config.js` to the repository. keep it in a local `dev-config.js` (git-ignored). ⚠️
 
-- Key: `OPENWEATHER_KEY`
-- Value: your OpenWeather API key
+### status .ᐟ
+fully functional and ready to use! potential future improvements: hourly charts, multi-day forecast, air quality index.
 
-Using the web dashboard: go to your project → Settings → Environment Variables → Add.
+<div align="center">═══════</div> <br>
 
-Using the CLI (example):
-
-```bash
-vercel env add OPENWEATHER_KEY production
-# follow prompts to paste your key
-```
-
-3. Deploy:
-
-```bash
-vercel --prod
-```
-
-Local development
-
-- Create a `.env` file with:
-
-```
-OPENWEATHER_KEY=your_key_here
-```
-
-- Run the Vercel dev server:
-
-```bash
-vercel dev
-```
-
-This will run the serverless function locally and the front-end at `http://localhost:3000` by default.
-
-Notes
-
-- The client now calls `/api/weather?city=...&units=metric` (or `units=imperial`) so the API key remains server-side.
-- The function forwards requests to OpenWeather and returns only the necessary fields (current and hourly), minimizing exposure and payload size.
-- If you prefer Netlify, the same proxy logic can be adapted into `netlify/functions` with minor changes.
-
-Security reminders
-
-- Never commit your API key to the repository. Keep it in environment variables.
-- Limit usage via the OpenWeather dashboard (if available) or rotate keys if exposed.
-
-If you want, I can also add a `vercel.json` with rewrites or a small `.env.example` file. Want me to add those?
-
-Local dev direct API (temporary, not for production)
-
-If you want to test locally without deploying the proxy, create a file named `dev-config.js` in the project root containing:
-
-```js
-window.__DEV_OPENWEATHER_KEY__ = "your_openweather_key_here";
-```
-
-This file is listed in `.gitignore` so it won't be committed. Then run a local static server (or open via `vercel dev`) and open the results page on `http://localhost:3000/results.html?city=London`.
-
-The client will automatically use the direct API when it detects `dev-config.js` and you're on `localhost`. You can also force dev mode by adding `?dev=1` to the URL.
-
-Warning: Do not commit `dev-config.js` or your API key to any public repository.
+*built with love and a lot of css gradients* ✧
