@@ -9,19 +9,28 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Code&family=Inter&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/weather-icons/2.0.10/css/weather-icons.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
 <body class="landing">
-    <div>
+    <div class="scene">
         <div class="sun"></div>
         <div class="cloud cloud1"></div>
         <div class="cloud cloud2"></div>
+        <div class="cloud cloud3"></div>
+        <div class="cloud cloud4"></div>
+        <div class="cloud cloud5"></div>
         <div class="grass"></div>
     </div>
-    <div id="container">
+    <main id="container" class="card">
         <h1>Weather Dashboard</h1>
-        <input type="text" id="city" placeholder="Enter city..."> <br>
-        <button id="searchButton">Search!</button>
-    </div>
+        <form id="searchForm" onsubmit="return false;">
+            <div class="input-row">
+                <input type="text" id="city" placeholder="Search city, e.g. London" aria-label="City">
+                <button id="searchButton" class="btn">Search</button>
+            </div>
+        </form>
+        <p class="muted">Quick search — results open on the results page.</p>
+    </main>
     <script src="script.js"></script>
 </body>
 </html>

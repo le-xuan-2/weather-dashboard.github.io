@@ -6,6 +6,7 @@
     <title>Weatherings</title>
     <link rel="icon" type="image/x-icon" href="images/cloud.png">
     <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/weather-icons/2.0.10/css/weather-icons.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
 <body id="resultsPage">
     <!-- Loading overlay -->
@@ -14,14 +15,43 @@
         <span>.</span><span>.</span><span>.</span>
         </div>
     </div>
+        <header class="results-header">
+                <a href="index.html" class="back">← Back</a>
+                <div class="header-right">
+                        <div class="unit-toggle">
+                                <label class="switch">
+                                    <input type="checkbox" id="unitToggle">
+                                    <span class="slider"></span>
+                                </label>
+                                <span id="unitLabel">°C</span>
+                        </div>
+                </div>
+        </header>
 
-    <div id="weather-card" class="weather-card" style="display:none;">
-        <div class="weather-icon" id="weather-icon"></div>
-        <div class="temperature" id="temperature"></div>
-        <div class="location" id="location"></div>
-        <div class="current-time" id="current-time"></div>
-        <div class="details" id="details"></div>
-      </div>
+        <main class="results-main">
+            <section id="weather-card" class="weather-card" style="display:none;">
+                <div class="top-row">
+                    <div class="left">
+                        <div class="weather-icon" id="weather-icon"></div>
+                        <div class="temperature" id="temperature"></div>
+                        <div class="location" id="location"></div>
+                        <div class="current-time" id="current-time"></div>
+                    </div>
+                    <div class="right" id="right-metrics">
+                        <div class="metric"><i class="wi wi-thermometer"></i> <span id="feels-like"></span></div>
+                        <div class="metric"><i class="wi wi-humidity"></i> <span id="humidity"></span></div>
+                        <div class="metric"><i class="wi wi-strong-wind"></i> <span id="wind"></span></div>
+                        <div class="metric"><i class="wi wi-barometer"></i> <span id="pressure"></span></div>
+                        <div class="metric"><i class="wi wi-day-sunny"></i> <span id="sunrise-sunset"></span></div>
+                    </div>
+                </div>
+
+                <div class="details" id="details"></div>
+                <h3>3-Hour Forecast (next 24h)</h3>
+                <div id="hourly" class="hourly"></div>
+            </section>
+        </main>
+    <script src="dev-config.js"></script>
     <script src="results.js"></script>
 </body>
 </html>

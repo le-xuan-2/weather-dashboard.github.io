@@ -1,0 +1,4 @@
+dev-config.js
+node_modules/
+.env
+.vercel
