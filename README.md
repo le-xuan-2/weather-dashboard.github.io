@@ -23,7 +23,7 @@ a sleek, minimal weather dashboard built with vanilla js, html & css. search for
 4. start a local server (e.g., `python3 -m http.server 3000`). <br>
 5. open `http://localhost:3000/index.html` and search for a city! <br>
 
-**important:** never commit your api key or `dev-config.js` to the repository. keep it in a local `dev-config.js` (git-ignored). ⚠️
+**important:** never commit your api key or `dev-config.js` to the repository. keep it in a local `dev-config.js` (git-ignore). ⚠️
 
 ### status .ᐟ
 fully functional and ready to use! potential future improvements: hourly charts, multi-day forecast, air quality index.
